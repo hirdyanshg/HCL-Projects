@@ -14,3 +14,4 @@ for block in [b.strip() for b in raw_sql.split("-- QUERY_NAME:") if b.strip()]:
     pd.read_sql_query(sql_stmt, conn).to_csv(f"reports/sql_outputs/{q_name}.csv", index=False)
 conn.close()
 print("SQLite database & 7 SQL outputs generated!")
+

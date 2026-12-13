@@ -11,7 +11,7 @@ An end-to-end data analytics pipeline diagnosing internal IT support delays, SLA
 
 ## How to Run
 ```bash
-git clone [https://github.com/shivantsharma2007-design/HCL-PROJECT-.git](https://github.com/shivantsharma2007-design/HCL-PROJECT-.git)
+git clone [https://github.com/hirdyanshg/HCL-Projects.git](https://github.com/hirdyanshg/HCL-Projects.git)
 cd HCL-PROJECT-
 pip install pandas numpy matplotlib
 python src/generate_raw_data.py
@@ -19,3 +19,4 @@ python src/clean_data.py
 python src/run_sql_pipeline.py
 python src/analyze_and_plot.py
 python tests/test_pipeline.py
+

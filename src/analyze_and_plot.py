@@ -51,3 +51,4 @@ ax.bar(p["path"], p["resolution_hrs"], color=["#10B981","#DC2626"])
 ax.set_title("Avg Resolution Time: FCR vs Escalated/Reopened"); ax.set_ylabel("Hours"); plt.tight_layout()
 plt.savefig("reports/charts/04_escalation_reopen_bottleneck.png", dpi=140); plt.close()
 print("KPIs & 4 PNG charts saved to reports/!")
+

@@ -103,3 +103,4 @@ with col4:
     fig4 = px.pie(dept_df, names="department", values="ticket_id", hole=0.45, title="Ticket Share by Department")
     fig4.update_layout(height=370)
     st.plotly_chart(fig4, use_container_width=True)
+

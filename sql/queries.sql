@@ -56,3 +56,4 @@ SELECT e.region, COUNT(*) AS total_tickets,
        ROUND(AVG(t.csat_score), 2) AS avg_csat
 FROM fact_tickets t JOIN dim_employees e ON t.employee_id = e.employee_id
 GROUP BY e.region ORDER BY total_tickets DESC;
+

@@ -47,3 +47,4 @@ CREATE TABLE fact_tickets (
     FOREIGN KEY (agent_id) REFERENCES dim_agents(agent_id),
     FOREIGN KEY (priority) REFERENCES dim_sla_policies(priority)
 );
+

@@ -16,3 +16,4 @@ tests = [
 ]
 pd.DataFrame(tests).to_csv("reports/test_results.csv", index=False)
 print(pd.DataFrame(tests).to_string(index=False))
+

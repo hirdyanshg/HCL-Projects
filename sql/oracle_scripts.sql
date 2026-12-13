@@ -93,3 +93,4 @@ FROM fact_tickets t
 JOIN dim_agents a ON t.agent_id = a.agent_id
 WHERE t.resolution_hrs IS NOT NULL AND a.agent_id <> 'AGT-00'
 GROUP BY a.agent_id, a.agent_name, a.support_tier;
+

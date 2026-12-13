@@ -136,3 +136,4 @@ tickets_df.loc[rng.choice(remaining_closed, size=30, replace=False), "resolved_a
 tickets_df = pd.concat([tickets_df, tickets_df.iloc[rng.choice(n_tickets, size=120, replace=False)]], ignore_index=True)
 tickets_df.to_csv("data/raw/tickets_raw.csv", index=False)
 print("Generated data/raw/ CSV files successfully.")
+
